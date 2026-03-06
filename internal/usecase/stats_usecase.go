@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"valancis-backend/db/sqlc"
-	"valancis-backend/pkg/cache"
+	"khazafurniture-backend/db/sqlc"
+	"khazafurniture-backend/pkg/cache"
 
 	"github.com/jackc/pgx/v5/pgtype"
 	"github.com/jackc/pgx/v5/pgxpool"

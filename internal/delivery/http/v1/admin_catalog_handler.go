@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
+	"khazafurniture-backend/pkg/utils"
 	"strconv"
 
 	"github.com/google/uuid"

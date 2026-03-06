@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"strings"
 
-	"valancis-backend/config"
+	"khazafurniture-backend/config"
 )
 
 // NewCORSMiddleware creates a CORS middleware with config injection

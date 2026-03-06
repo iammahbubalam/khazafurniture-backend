@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"log/slog"
 	"net/http"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
 	"strconv"
 )
 

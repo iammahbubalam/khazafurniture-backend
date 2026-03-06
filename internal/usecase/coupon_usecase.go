@@ -3,7 +3,7 @@ package usecase
 import (
 	"context"
 	"fmt"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 	"strings"
 	"time"
 

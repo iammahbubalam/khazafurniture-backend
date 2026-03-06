@@ -3,11 +3,11 @@ package sqlcrepo
 import (
 	"context"
 	"fmt"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 	"strconv"
 
 	// Import the GENERATED SQLC package alias
-	"valancis-backend/db/sqlc"
+	"khazafurniture-backend/db/sqlc"
 	"time"
 
 	"github.com/google/uuid"

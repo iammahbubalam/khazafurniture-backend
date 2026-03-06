@@ -3,8 +3,8 @@ package v1
 import (
 	"encoding/json"
 	"net/http"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
 	"strconv"
 )
 

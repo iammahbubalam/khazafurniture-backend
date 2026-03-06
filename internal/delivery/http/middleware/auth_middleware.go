@@ -3,8 +3,8 @@ package middleware
 import (
 	"context"
 	"net/http"
-	"valancis-backend/internal/domain"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/pkg/utils"
 	"strings"
 )
 

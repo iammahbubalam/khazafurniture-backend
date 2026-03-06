@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"net/http"
 	"time"
-	"valancis-backend/internal/domain"
-	"valancis-backend/pkg/cache"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/pkg/cache"
 )
 
 type ConfigHandler struct {

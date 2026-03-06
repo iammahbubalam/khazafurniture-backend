@@ -3,7 +3,7 @@ package v1
 import (
 	"encoding/xml"
 	"net/http"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/usecase"
 )
 
 type SitemapHandler struct {

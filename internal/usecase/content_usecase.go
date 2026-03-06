@@ -2,8 +2,8 @@ package usecase
 
 import (
 	"context"
-	"valancis-backend/internal/domain"
-	repo "valancis-backend/internal/repository/sqlc"
+	"khazafurniture-backend/internal/domain"
+	repo "khazafurniture-backend/internal/repository/sqlc"
 	"time"
 )
 

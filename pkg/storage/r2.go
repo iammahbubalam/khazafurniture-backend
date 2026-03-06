@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/pkg/utils"
 
 	"github.com/aws/aws-sdk-go-v2/aws"
 	"github.com/aws/aws-sdk-go-v2/config"

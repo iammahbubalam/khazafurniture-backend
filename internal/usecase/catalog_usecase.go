@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 	"time"
-	"valancis-backend/config"
-	"valancis-backend/internal/domain"
-	"valancis-backend/pkg/cache"
-	"valancis-backend/pkg/storage"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/config"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/pkg/cache"
+	"khazafurniture-backend/pkg/storage"
+	"khazafurniture-backend/pkg/utils"
 )
 
 type CatalogUsecase struct {

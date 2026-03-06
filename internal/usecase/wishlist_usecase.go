@@ -2,7 +2,7 @@ package usecase
 
 import (
 	"context"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 )
 
 type WishlistUsecase struct {

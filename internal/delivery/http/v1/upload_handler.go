@@ -4,8 +4,8 @@ import (
 	"log"
 	"net/http"
 	"path/filepath"
-	"valancis-backend/pkg/storage"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/pkg/storage"
+	"khazafurniture-backend/pkg/utils"
 	"strings"
 )
 

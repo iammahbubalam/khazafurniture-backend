@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"strings"
 
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
 )
 
 type OrderHandler struct {

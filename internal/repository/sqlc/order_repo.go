@@ -3,8 +3,8 @@ package sqlcrepo
 import (
 	"context"
 	"encoding/json"
-	"valancis-backend/db/sqlc"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/db/sqlc"
+	"khazafurniture-backend/internal/domain"
 
 	"github.com/jackc/pgx/v5/pgtype"
 	"github.com/jackc/pgx/v5/pgxpool"

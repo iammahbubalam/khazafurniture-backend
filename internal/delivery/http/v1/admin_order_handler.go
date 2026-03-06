@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"net/http"
 	"strconv"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
 )
 
 type AdminOrderHandler struct {

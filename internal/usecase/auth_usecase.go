@@ -7,8 +7,8 @@ import (
 	"log/slog"
 	"net/http"
 	"net/url"
-	"valancis-backend/internal/domain"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/pkg/utils"
 	"strings"
 	"time"
 )

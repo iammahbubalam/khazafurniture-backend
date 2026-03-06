@@ -3,7 +3,7 @@ package sqlcrepo
 import (
 	"context"
 	"fmt"
-	"valancis-backend/config"
+	"khazafurniture-backend/config"
 
 	"github.com/jackc/pgx/v5/pgxpool"
 )

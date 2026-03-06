@@ -3,9 +3,9 @@ package usecase
 import (
 	"context"
 	"fmt"
-	"valancis-backend/config"
-	"valancis-backend/internal/domain"
-	"valancis-backend/pkg/cache"
+	"khazafurniture-backend/config"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/pkg/cache"
 	"time"
 )
 

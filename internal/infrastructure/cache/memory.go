@@ -1,7 +1,7 @@
 package cache
 
 import (
-	"valancis-backend/pkg/cache"
+	"khazafurniture-backend/pkg/cache"
 	"time"
 
 	gocache "github.com/patrickmn/go-cache"

@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 	"log/slog"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/infrastructure/facebook"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/infrastructure/facebook"
+	"khazafurniture-backend/pkg/utils"
 )
 
 type OrderUsecase struct {

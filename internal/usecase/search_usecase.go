@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 )
 
 type searchUsecase struct {

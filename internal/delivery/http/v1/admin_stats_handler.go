@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/usecase"
 	"strconv"
 	"time"
 )

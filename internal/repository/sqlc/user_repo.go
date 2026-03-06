@@ -2,8 +2,8 @@ package sqlcrepo
 
 import (
 	"context"
-	"valancis-backend/db/sqlc"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/db/sqlc"
+	"khazafurniture-backend/internal/domain"
 	"time"
 
 	"github.com/jackc/pgx/v5/pgtype"

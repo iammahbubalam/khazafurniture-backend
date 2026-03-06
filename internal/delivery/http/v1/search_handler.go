@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 )
 
 type SearchHandler struct {

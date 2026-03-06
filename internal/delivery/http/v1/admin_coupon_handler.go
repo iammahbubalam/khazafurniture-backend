@@ -2,7 +2,7 @@ package v1
 
 import (
 	"net/http"
-	"valancis-backend/internal/usecase"
+	"khazafurniture-backend/internal/usecase"
 )
 
 // AdminCouponHandler handles admin coupon management endpoints.

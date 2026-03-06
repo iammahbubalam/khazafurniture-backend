@@ -2,8 +2,8 @@ package middleware
 
 import (
 	"net/http"
-	"valancis-backend/pkg/logger"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/pkg/logger"
+	"khazafurniture-backend/pkg/utils"
 	"time"
 
 	"github.com/google/uuid"

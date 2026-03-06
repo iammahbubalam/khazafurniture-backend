@@ -3,9 +3,9 @@ package v1
 import (
 	"encoding/json"
 	"net/http"
-	"valancis-backend/internal/domain"
-	"valancis-backend/internal/usecase"
-	"valancis-backend/pkg/utils"
+	"khazafurniture-backend/internal/domain"
+	"khazafurniture-backend/internal/usecase"
+	"khazafurniture-backend/pkg/utils"
 )
 
 type WishlistHandler struct {

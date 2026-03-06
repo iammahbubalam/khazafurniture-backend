@@ -2,7 +2,7 @@ package middleware
 
 import (
 	"net/http"
-	"valancis-backend/internal/domain"
+	"khazafurniture-backend/internal/domain"
 )
 
 // AdminMiddleware ensures the authenticated user has the 'admin' role.
