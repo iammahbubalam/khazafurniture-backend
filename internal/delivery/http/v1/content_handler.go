@@ -3,6 +3,8 @@ package v1
 import (
 	"encoding/json"
 	"net/http"
+	"strings"
+
 	"khazafurniture-backend/internal/usecase"
 )
 
@@ -15,7 +17,7 @@ func NewContentHandler(u usecase.ContentUsecase) *ContentHandler {
 }
 
 func (h *ContentHandler) GetContent(w http.ResponseWriter, r *http.Request) {
-	key := r.PathValue("key")
+	key := strings.ReplaceAll(r.PathValue("key"), " ", "_")
 	if key == "" {
 		http.Error(w, "Key is required", http.StatusBadRequest)
 		return
@@ -34,7 +36,7 @@ func (h *ContentHandler) GetContent(w http.ResponseWriter, r *http.Request) {
 }
 
 func (h *ContentHandler) UpsertContent(w http.ResponseWriter, r *http.Request) {
-	key := r.PathValue("key")
+	key := strings.ReplaceAll(r.PathValue("key"), " ", "_")
 	if key == "" {
 		http.Error(w, "Key is required", http.StatusBadRequest)
 		return

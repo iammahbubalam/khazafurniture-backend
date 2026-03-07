@@ -56,7 +56,11 @@ func (h *OrderHandler) AddToCart(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "Invalid request", http.StatusBadRequest)
 		return
 	}
-	slog.Info("Handler: AddToCart Request", "user_id", user.ID, "product_id", req.ProductID, "variant_id", *req.VariantID, "quantity", req.Quantity)
+	variantIDStr := "none"
+	if req.VariantID != nil {
+		variantIDStr = *req.VariantID
+	}
+	slog.Info("Handler: AddToCart Request", "user_id", user.ID, "product_id", req.ProductID, "variant_id", variantIDStr, "quantity", req.Quantity)
 
 	// L9: Validate quantity bounds
 	if req.Quantity <= 0 {
